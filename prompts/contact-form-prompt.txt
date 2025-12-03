@@ -1,0 +1,19 @@
+Generate a Contact Form section using Tailwind CSS.
+
+Requirements:
+- Section heading + subtext
+- Form fields:
+  - Name
+  - Email
+  - Message textarea
+- Use required attribute on all fields
+- Clean layout:
+  - Mobile: full width
+  - Desktop: form centered, max-w-lg
+- Include proper labels for accessibility
+- Add a primary submit button with hover effect
+- Use rounded-lg, shadow-md, p-6
+
+Return only the HTML for the contact form section.
+
+updated change contact section background to something more unique and attractive add little hover effect

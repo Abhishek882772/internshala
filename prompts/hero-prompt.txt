@@ -1,0 +1,12 @@
+Generate a modern hero section using Tailwind CSS.
+
+Requirements:
+- Large headline (bold, 4xl–6xl)
+- Subtext paragraph with max-w-md
+- Primary CTA button + Secondary button
+- A right-side image from Unsplash (tech/business theme)
+- Responsive: stack on mobile, two-column on desktop
+- Full-width section with generous padding (py-20)
+- Professional layout with center alignment for mobile
+
+Return only the HTML for the hero section.

@@ -1,0 +1,13 @@
+Generate a clean, modern footer using HTML + Tailwind CSS.
+
+Requirements:
+- Company small description
+- Quick links
+- Social icons (placeholder SVGs)
+- Copyright line
+- Responsive grid layout
+- Good spacing and contrast
+
+Output:
+- Only section HTML
+- Use Tailwind CSS

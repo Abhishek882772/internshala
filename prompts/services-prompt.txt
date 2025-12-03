@@ -1,0 +1,19 @@
+Create a services/features section with responsive cards using HTML + Tailwind CSS.
+
+Requirements:
+- 3 to 6 cards
+- Each card includes:
+  - Icon (use Heroicons or placeholder SVG)
+  - Title
+  - Short description
+- Cards should have:
+  - Rounded corners
+  - Soft shadows
+  - Hover effect
+  - Clean spacing (p-6, gap-6)
+- Section needs container + center heading
+- Must be fully responsive: grid layout for desktop, stacked on mobile
+
+Output:
+- Only section HTML
+- Use Tailwind CSS
